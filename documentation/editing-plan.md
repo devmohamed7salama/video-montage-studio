@@ -1,0 +1,39 @@
+# Scene-by-Scene Editing Plan — Mohamed Salama (`vid2.mp4`)
+
+## Brand Identity & Technical Specifications
+- **Creator:** Eng. Mohamed Salama (`@devmohamed7salama` / `@mohamedsalama_06`)
+- **Resolution & Aspect Ratio:** `1080x1920` (9:16 Vertical Reels/TikTok/Shorts)
+- **Frame Rate:** `30fps` (Source-matched to `inputs/vid2.mp4`) / `60fps` option supported
+- **Duration:** `114.08s` (`3422 frames @ 30fps`)
+- **Color Palette (Strictly from Brand Identity Board):**
+  - Primary Burgundy: `#800020` / `#710D2C`
+  - Deep Burgundy (Shadows & Contrast): `#51091F`
+  - Accent Rose: `#D45060`
+  - Warm Beige Background: `#F3E6D5`
+  - Cream Surface: `#FFF9F2`
+  - Ink Black (Outlines & Brutalist Borders): `#24151A`
+- **Typography Fusion:**
+  - Primary Arabic: `Cairo` / `Noto Kufi Arabic Bold` (Bold 700 / ExtraBold 800 / Black 900)
+  - Secondary Calligraphic Accent: `Ruq'ah` (`Aref Ruqaa` / `Amiri Bold Italic` / `Arabic Typesetting`)
+  - English Technical & Headlines: `Poppins` / `Inter` / `JetBrains Mono`
+
+---
+
+## Scene Breakdown (00:00.00 — 01:54.08)
+
+| Scene | Timestamp | Spoken Dialogue | Creator Mode | Visual Concept & Techniques | Assets & Icons | Sound Effects (SFX) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | `00.00s - 05.38s` | شايفك يا هندسة يا اللي دخلت حاسبات ورايح تطلب اللابتوب الجيمنج التنين | **Mode B** (Creator Cutout / Cover Story) | **Cover Story + Kinetic Hook**: Editorial magazine header, radar scan target on freshman student, oversized Cairo + Ruq'ah title `"شايفك يا هندسة"` & `"اللابتوب التنين؟!"` | Crown logo, `</>` symbol, Dragon badge SVG | `whoosh.wav`, `pop.wav` |
+| **02** | `05.38s - 11.10s` | عشان رايح تتعلم برمجة.. آه، برمجة؟! أنت كده رايح تفتح سايبر على فكرة، مش رايح تتعلم! | **Mode B -> Mode A** (Editorial Creator Card) | **Comedic Punch-In + Stamp**: At `6.85s` (`"آه، برمجة؟!"`) sudden zoom + skeptical Ruq'ah bubble. At `8.26s` (`"تفتح سايبر"`) Neo-Brutalist "Cyber Cafe Neon Sign" vs crossed-out Code card + giant rubber stamp `"فاتح سايبر!"` | Gamepad SVG, Neon Cyber sign, Rubber Stamp | `record_scratch.wav`, `stamp_hit.wav` |
+| **03** | `11.10s - 22.04s` | اسمع مني.. وده يبقى اللابتوب الجيمنج التنين اللي أنا بدأت بيه.. يا سلام، سامع الطرب؟ سامع الطرب؟! | **Mode B** (Creator Cutout / Frame Break) | **Comedic HP Laptop Callout + Audio Visualizer**: Graphic hand-drawn arrows pointing at the battered silver HP laptop (`"لاب HP غلبان طالع عين أمه"`). At `18.85s` (`"سامع الطرب؟"`) animated soundwave equalizer + `120 dB` snoring/turbine meter + musical notes | HP laptop callout badge, Soundwave meter, Snoring/Turbine icons | Original laptop fan audio boosted + `pop.wav`, `ding.wav` |
+| **04** | `22.04s - 35.38s` | ونفس اللاب ده هو اللي أنا بدأت أول فترة في الجامعة بيه، وهو اللي أنا كتبت أول سطر كود عليه عادي جداً واشتغل.. بس احتياجاتي بقت أعلى | **Mode A** (Editorial Creator Card — Upper Left / Right) | **UI World + Chart Grow**: Live animated code editor card (`first_code.js`) typing `"Hello World! شغال عادي جداً"`, transitioning at `28.88s` to an animated Needs Growth bar chart (`سنة أولى` vs `احتياجات أعلى`) | Code editor UI, Growth bar chart | `typing.wav`, `whoosh.wav`, `click.wav` |
+| **05** | `35.38s - 41.02s` | ولما غيرت رحت جبت اللابتوب الـ ASUS TUF Gaming A15.. اللي مواصفاته... | **Mode C** (Full-Screen Motion Graphics — Creator Removed) | **Full Mockup Reveal**: Creator is completely removed from screen; transparent cutout of **ASUS TUF Gaming A15** (`asus_tuf_a15.png`) floats in on an editorial Burgundy & Beige pedestal with bold title & mystery spec tags (`CPU: ???`, `GPU: ???`) | `public/generated/asus_tuf_a15.png`, TUF badge | `whoosh.wav`, `sub_impact.wav` |
+| **06** | `41.02s - 54.08s` | لأ، مش مهم نعرف مواصفاته دلوقتي! المهم قبل ما نعرف مواصفات اللابتوب.. عايزين نعرف إحنا هنتعلم إيه عليه.. بعيداً عن اللعب! | **Mode C -> Mode B** (Blurred Freeze Frame + Liquid Glass + Comedic Pop) | **Freeze & Blur + Glass Type + Paper Cut**: At `41.02s` scene freezes & blurs (`freeze_41s.jpg`), crossing out `"المواصفات ❌"` and writing word-by-word: **"المهم نعرف هنتعلم إيه الأول قبل ما نفكر في الإمكانيات!"**. At `49.20s` (`"بعيداً عن اللعب!"`) comedic pop-up sticker (`"بعيداً عن اللعب ها؟ 😉🎮"`) | `public/generated/freeze_41s.jpg`, Liquid Glass board, Torn paper strip | `record_scratch.wav`, `shutter_flash.wav`, `funny_boing.wav`, `stamp_hit.wav` |
+| **07** | `54.08s - 63.56s` | يعني مثلاً لو إحنا داخلين تراك زي الـ Front-end والـ Web Development، هنحتاج جهاز Core i3، Ryzen 3، رامات 8، 16، وطبعاً SSD عشان السرعة | **Mode C / Mode A** (Editorial Track Infographic #01) | **Real Tech Icons + Spec Blueprint**: Official HTML5, CSS3, JS, React logos animate in; progressive hardware spec cards appear on cue (`Core i3 / Ryzen 3`, `8GB / 16GB RAM`, `SSD عشان السرعة ⚡`) | Official SVG logos: HTML5, CSS3, JS, React, Intel, AMD, NVMe SSD | `pop.wav`, `click.wav`, `ding.wav` |
+| **08** | `63.56s - 74.50s` | طب لو إحنا هنتعلم Back-end و Laravel و Docker وهنخش مستوى أعلى، هنعوز نعلى بالمعالج شوية والرامات شوية عشان نعرف نشتغل بشكل سلس | **Mode C / Mode A** (Editorial Track Infographic #02) | **Architecture & Level-Up Diagram**: Official Laravel, PHP, Docker whale, Database, Linux icons animate in; animated upgrade meters (`CPU Level Up ⬆ Core i5 / Ryzen 5`, `RAM 16GB+`, `أداء سلس ومريح ✅`) | Official SVG logos: Laravel, PHP, Docker, Database | `whoosh.wav`, `pop.wav`, `ding.wav` |
+| **09** | `74.50s - 84.15s` | طيب لو دخلنا مجال زي الـ Machine Learning والـ AI والـ Game Development، هنا بقى إحنا هنضطر نبص لكارت الشاشة شوية.. لابتوب جيمنج شوية | **Mode C / Mode A** (Editorial Track Infographic #03) | **AI / Game Dev + GPU Spotlight**: Official Python, PyTorch, AI Neural Net, Unity, Unreal Engine, NVIDIA RTX logos; animated dual-fan GPU card lights up (`"كارت الشاشة أساسي هنا 🔥"`) + `"هنا فعلاً لابتوب جيمنج ✅"` | Official SVG logos: Python, TensorFlow/PyTorch, Unity, Unreal, NVIDIA GPU | `sub_impact.wav`, `whoosh.wav`, `ding.wav` |
+| **10** | `84.15s - 89.06s` | وبرضه بعد كل الكلام ده عارف إن أنت هتروح تجيب اللابتوب الجيمنج عشان المشاريع! | **Mode B** (Creator Cutout / Comedic HUD) | **Comedic "Lie Detector" / Excuse Card**: Punch-in on creator with humorous checklist (`"الحجة: عشان مشاريع التخرج 😇"`, `"الحقيقة: RGB + ألعاب ثقيلة 🎮"`) and giant Ruq'ah stamp `"عشان المشاريع طبعاً! 😂"` | Comedic Lie Detector card, Ruq'ah stamp | `funny_boing.wav`, `stamp_hit.wav` |
+| **11** | `89.06s - 100.00s` | يعني عايزك تعرف إن مش معنى إن الجهاز إمكانياته أعلى معناه إن هو ده الاختيار الصح.. رميت فلوسك في الأرض.. مواصفات عالية في الفاضي | **Mode A** (Editorial Split Comparison) | **Editorial Warning & Usage Gauge**: Neo-Brutalist equation card (`إمكانيات أعلى ≠ الاختيار الصح`) + animated waste meter (`"مواصفات في الفاضي 85% مهدرة 💸"`) | Comparison card, Waste meter | `whoosh.wav`, `click.wav` |
+| **12** | `100.00s - 104.74s` | كأنك بالظبط رايح تشتري عربية نقل عشان تروح تجيب بيها عيش! طب ما توفر الفلوس وهات عجلة! | **Mode C** (Full-Screen Cartoon Animation) | **Cartoon Semi-Truck vs Bicycle**: Custom cartoon character driving a massive 18-wheeler flatbed semi-truck carrying ONE tiny loaf of bread (`truck_bread_cartoon.png`) rolls across the screen with air horn; at `103.02s` wipes to an animated Bicycle (`"هات عجلة ووفّر فلوسك! 🚲"`) | `public/generated/truck_bread_cartoon.png`, Animated Bicycle SVG | `truck_horn.wav`, `bike_bell.wav`, `whoosh.wav` |
+| **13** | `104.74s - 114.08s` | يعني المطلوب منك إن أنت تبدأ باللي معاك دلوقتي، ووقت ما تحس إن أنت محتاج إن أنت تعلي، علي.. وبس سلام! | **Mode A -> Branded End Card** | **Checklist Summary + Mohamed Salama Brand Outro**: 3-step golden rule checklist (`ابدأ باللي معاك`, `اتعلم الأول`, `علّي وقت الحاجة`) + Official Brand Identity Card (`Mohamed Salama • Frontend Developer • @devmohamed7salama`) | Brand Crown, `</>` icon, Social icons (GitHub, YouTube, TikTok, Instagram) | `pop.wav`, `ding.wav`, `sub_impact.wav` |
+

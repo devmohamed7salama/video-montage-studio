@@ -1,0 +1,11 @@
+{
+  "name": "college-vs-market-reels",
+  "version": "1.0.0",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 91.5,
+  "entry": "index.html",
+  "skill": "hyperframes",
+  "authoringSkill": "hyperframes"
+}

@@ -1,0 +1,313 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Outfit", "Inter", sans-serif;
+      color: #F2EBE0;
+    }
+    .hashtag-wrap {
+      position: absolute;
+      top: 46px;
+      right: 42px;
+      display: flex;
+      align-items: center;
+      direction: rtl;
+    }
+    .hashtag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 24px;
+      border-radius: 999px;
+      background: rgba(29, 4, 9, 0.84);
+      border: 2px solid rgba(242, 235, 224, 0.45);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(12px);
+    }
+    .hashtag-symbol {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #6E1629;
+      border: 1.5px solid #E5C158;
+      color: #E5C158;
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .hashtag-text {
+      font-size: 22px;
+      font-weight: 900;
+      color: #F2EBE0;
+      letter-spacing: 0.3px;
+    }
+    .scene-card-wrap {
+      position: absolute;
+      top: 118px;
+      left: 42px;
+      right: 42px;
+    }
+    .scene-card {
+      direction: rtl;
+      text-align: right;
+      background: linear-gradient(135deg, #6E1629 0%, #22050B 100%);
+      border: 2.5px solid #F2EBE0;
+      border-radius: 28px;
+      padding: 24px 30px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68);
+    }
+    .badge-pill {
+      display: inline-block;
+      background: #E5C158;
+      color: #1D0409;
+      font-weight: 900;
+      font-size: 18px;
+      padding: 4px 16px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      font-size: 36px;
+      font-weight: 900;
+      color: #F2EBE0;
+      line-height: 1.28;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .sub-box {
+      background: rgba(242, 235, 224, 0.12);
+      border: 2px solid rgba(242, 235, 224, 0.38);
+      border-radius: 18px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .sub-box-light {
+      background: #F2EBE0;
+      color: #1D0409;
+      border: 2px solid #E5C158;
+      border-radius: 18px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .sub-title {
+      font-size: 22px;
+      font-weight: 900;
+    }
+    .sub-desc {
+      font-size: 16px;
+      font-weight: 700;
+      color: #E5C158;
+      margin-top: 4px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="graphics" data-width="1080" data-height="1920">
+    <!-- Persistent Top Professional Hashtag Only -->
+    <div id="brand-hashtag" class="clip hashtag-wrap" data-start="0" data-duration="91.5" data-track-index="0">
+      <div class="hashtag-badge">
+        <span class="hashtag-symbol">#</span>
+        <span class="hashtag-text" data-var-text="episodeTitle">الكلية_ولا_سوق_العمل</span>
+      </div>
+    </div>
+
+    <!-- Card 1: Hook (0.05s - 3.30s) -->
+    <div id="card-hook" class="clip scene-card-wrap" data-start="0.05" data-duration="3.25" data-track-index="1">
+      <div id="card-hook-inner" class="scene-card">
+        <div class="badge-pill">تصحيح مفهوم شائع</div>
+        <div class="card-title">هل الكلية فعلاً <span style="color:#E5C158">"ملهاش لازمة"</span>؟</div>
+      </div>
+    </div>
+
+    <!-- Card 2: College Alone Not Enough (3.32s - 7.08s) -->
+    <div id="card-not-enough" class="clip scene-card-wrap" data-start="3.32" data-duration="3.76" data-track-index="1">
+      <div id="card-not-enough-inner" class="scene-card" style="border-color:#E5C158">
+        <div class="badge-pill">الحقيقة المهمة</div>
+        <div class="card-title">الكلية لوحدها عمرها ما هتكون كفاية!</div>
+      </div>
+    </div>
+
+    <!-- Card 3: Engineering Foundation (7.10s - 14.80s) -->
+    <div id="card-foundation" class="clip scene-card-wrap" data-start="7.10" data-duration="7.70" data-track-index="1">
+      <div id="card-foundation-inner" class="scene-card">
+        <div class="badge-pill">دور الكلية الحقيقي</div>
+        <div class="card-title">الكلية بتديك <span style="color:#E5C158">الأساس العلمي</span> عشان تفهم أنت بتعمل إيه</div>
+      </div>
+    </div>
+
+    <!-- Card 4: Web & Mobile Tracks (14.84s - 20.62s) -->
+    <div id="card-tracks" class="clip scene-card-wrap" data-start="14.84" data-duration="5.78" data-track-index="1">
+      <div id="card-tracks-inner" class="scene-card">
+        <div class="card-title" style="font-size:28px">الكلية مش كورس تخرّج مباشر لمسمى وظيفي:</div>
+        <div class="grid-2" dir="ltr">
+          <div class="sub-box">
+            <div class="sub-title">Web Developer</div>
+            <div class="sub-desc">Self-Study Track</div>
+          </div>
+          <div class="sub-box">
+            <div class="sub-title">Mobile App Dev</div>
+            <div class="sub-desc">Self-Study Track</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5: CS Core Pillars (20.66s - 28.06s) -->
+    <div id="card-cs-core" class="clip scene-card-wrap" data-start="20.66" data-duration="7.40" data-track-index="1">
+      <div id="card-cs-core-inner" class="scene-card">
+        <div class="card-title" style="font-size:28px">أساسيات علوم الحاسب في الكلية (CS Core):</div>
+        <div class="grid-2" dir="ltr">
+          <div class="sub-box">
+            <div class="sub-title">Algorithms</div>
+            <div class="sub-desc">Problem Solving</div>
+          </div>
+          <div class="sub-box">
+            <div class="sub-title">Architecture</div>
+            <div class="sub-desc">CPU & Hardware</div>
+          </div>
+          <div class="sub-box">
+            <div class="sub-title">Operating Systems</div>
+            <div class="sub-desc">Processes & Memory</div>
+          </div>
+          <div class="sub-box">
+            <div class="sub-title">Networks</div>
+            <div class="sub-desc">Protocols & Layers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6: Job Market Requirements (28.10s - 40.82s) -->
+    <div id="card-market" class="clip scene-card-wrap" data-start="28.10" data-duration="12.72" data-track-index="1">
+      <div id="card-market-inner" class="scene-card">
+        <div class="badge-pill">متطلبات سوق العمل</div>
+        <div class="card-title" style="font-size:30px">أكتر حاجة بتفرق في التوظيف والشركات:</div>
+        <div class="grid-3" dir="ltr">
+          <div class="sub-box-light">
+            <div class="sub-title">GitHub</div>
+            <div style="font-size:16px;font-weight:800;color:#6E1629">مشاريعك</div>
+          </div>
+          <div class="sub-box-light">
+            <div class="sub-title">Strong CV</div>
+            <div style="font-size:16px;font-weight:800;color:#6E1629">سيرتك الذاتية</div>
+          </div>
+          <div class="sub-box-light">
+            <div class="sub-title">Portfolio</div>
+            <div style="font-size:16px;font-weight:800;color:#6E1629">سابقة أعمالك</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 7: Grades vs Real Building (40.86s - 48.66s) -->
+    <div id="card-grades" class="clip scene-card-wrap" data-start="40.86" data-duration="7.80" data-track-index="1">
+      <div id="card-grades-inner" class="scene-card">
+        <div style="font-size:24px;color:rgba(242,235,224,0.7);text-decoration:line-through;margin-bottom:8px">
+          جبت كام في مادة الـ Algorithms؟
+        </div>
+        <div class="card-title" style="font-size:32px">
+          السؤال الحقيقي: هتقدر تقدّم إيه للشركة وتبني إيه؟
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8: Software Engineering Team Skills (48.70s - 54.22s) -->
+    <div id="card-team" class="clip scene-card-wrap" data-start="48.70" data-duration="5.52" data-track-index="1">
+      <div id="card-team-inner" class="scene-card">
+        <div class="card-title" style="font-size:28px;color:#E5C158">مهارات المهندس داخل الشركة:</div>
+        <div class="grid-2">
+          <div class="sub-box"><div class="sub-title">العمل مع الـ Team</div></div>
+          <div class="sub-box"><div class="sub-title">فهم الـ Requirement</div></div>
+          <div class="sub-box"><div class="sub-title">عمل Plan صح</div></div>
+          <div class="sub-box"><div class="sub-title">إدارة المشروع صح</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 9: Golden Advice (54.26s - 68.12s) -->
+    <div id="card-advice" class="clip scene-card-wrap" data-start="54.26" data-duration="13.86" data-track-index="1">
+      <div id="card-advice-inner" class="scene-card" style="border-color:#E5C158">
+        <div class="badge-pill">نصيحة ذهبية لكل طالب</div>
+        <div class="card-title">متستناش الكلية تخلص.. ابدأ اتعلم وطوّر نفسك من دلوقتي جنب دراستك!</div>
+      </div>
+    </div>
+
+    <!-- Card 10: The Winning Formula (68.16s - 83.00s) -->
+    <div id="card-formula" class="clip scene-card-wrap" data-start="68.16" data-duration="14.84" data-track-index="1">
+      <div id="card-formula-inner" class="scene-card">
+        <div class="badge-pill">معادلة النجاح البرمجي</div>
+        <div class="grid-3">
+          <div class="sub-box">
+            <div class="sub-title">أساس الكلية</div>
+            <div class="sub-desc">CS Foundation</div>
+          </div>
+          <div class="sub-box">
+            <div class="sub-title">+ مشاريعك</div>
+            <div class="sub-desc">Real Projects</div>
+          </div>
+          <div class="sub-box-light">
+            <div class="sub-title">= مهارة قوية</div>
+            <div style="font-size:15px;font-weight:800;color:#6E1629">Job-Ready</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 11: Call to Action Comment (83.04s - 91.45s) -->
+    <div id="card-cta" class="clip scene-card-wrap" data-start="83.04" data-duration="8.41" data-track-index="1">
+      <div id="card-cta-inner" class="scene-card" style="border-color:#F2EBE0">
+        <div class="badge-pill">شاركنا رأيك في الكومنتات</div>
+        <div class="card-title" style="font-size:32px">
+          إيه أكتر حاجة الكلية مش بتقدمها ومحتاجينها جداً في سوق العمل؟
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cards = [
+      ["#card-hook-inner", 0.05, 3.25],
+      ["#card-not-enough-inner", 3.32, 3.76],
+      ["#card-foundation-inner", 7.10, 7.70],
+      ["#card-tracks-inner", 14.84, 5.78],
+      ["#card-cs-core-inner", 20.66, 7.40],
+      ["#card-market-inner", 28.10, 12.72],
+      ["#card-grades-inner", 40.86, 7.80],
+      ["#card-team-inner", 48.70, 5.52],
+      ["#card-advice-inner", 54.26, 13.86],
+      ["#card-formula-inner", 68.16, 14.84],
+      ["#card-cta-inner", 83.04, 8.41]
+    ];
+
+    cards.forEach(([sel, start, dur]) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: -35, scale: 0.92 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(1.6)" },
+        start
+      );
+      tl.to(
+        sel,
+        { opacity: 0, y: -20, scale: 0.95, duration: 0.22, ease: "power2.in" },
+        start + dur - 0.24
+      );
+    });
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["graphics"] = tl;
+  </script>
+</template>

@@ -1,0 +1,7 @@
+# قواعد استوديو المونتاج البرمجي (GEMINI.md)
+
+أنت تعمل داخل استوديو المونتاج البرمجي (`video-montage-studio`) الخاص بالمهندس **محمد سلامة (`@devmohamed7salama`)**.
+- عند العمل على أي فيديو جديد في `inputs/vidX`، التزم التزاماً كاملاً بجميع القواعد الفنية، وعلى رأسها **ترانزيشن الويفز الأساسي (`BrandWaveTransitionOverlay + swoosh_wave.wav`)** على قطعات الكاميرا والدخول/الخروج من المشاهد، وحركة الكاميرا ثلاثية الأبعاد (`3D Camera Effects`) داخل البوردات والـ `3D UI Models` (مثل شات واتساب وغيره)، والـ `Blur Overlays`، والـ `Floating Graphical Visuals` أعلى الشاشة، والتوسيط الأفقي المتماثل الموثقة في **`BURGUNDY_AE_STYLE_BLUEPRINT.md` (نسخة `VID5 Master Edition`)** ومهارة `.agents/skills/video-montage-studio/SKILL.md`.
+- **قاعدة الإنتاج المزدوج الإلزامية (`Mandatory Joint Video + Thumbnail Delivery`):**
+  يجب دائماً إنتاج **الفيديو النهائي (`outputs/vidX_mohamed_salama_final.mp4`)** بالتوازي مع **ثامبنيل الريلز الخاصة به (`outputs/vidX_reels_thumbnail.jpg`)** وتسليمهما معاً بشكل مباشر في نفس دورة العمل، بنفس ستايل الفيديو الخامس (`vid5`) وتوزيع الثامبنيل الديناميكي المتجدد مع الاعتماد الإلزامي على **الصور المرجعية الدائمة لملامح المهندس محمد سلامة المحفوظة في `public/assets/mohamed_salama_face_refs/mohamed_salama_master_face_sheet.jpg` (`mohamed_face_ref_1..4`)** بجانب ملابس المتحدث من الفيديو للحفاظ على ملامح وجهه الحقيقية بنسبة 100%.
+- يُمنع استخدام أي إيموجي نصي (`0 Unicode Emojis`) أو نصوص كاميرا تقنية (`3D CAM // BOARD`) داخل الفيديو.

@@ -1,0 +1,248 @@
+<!doctype html>
+<html
+  lang="ar"
+  dir="rtl"
+  data-composition-variables='[
+    {"id":"speakerName","type":"string","label":"اسم المتحدث","default":"مهندس محمد سلامة"},
+    {"id":"episodeTitle","type":"string","label":"هاشتاج الفيديو","default":"الكلية_ولا_سوق_العمل"},
+    {"id":"brandBurgundy","type":"color","label":"اللون العنابي الأساسي","default":"#6E1629"},
+    {"id":"brandCream","type":"color","label":"اللون الكريمي الأساسي","default":"#F2EBE0"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>الكلية vs سوق العمل البرمجي - مهندس محمد سلامة</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root {
+        --brand-burgundy: #6E1629;
+        --brand-burgundy-dark: #3D0A15;
+        --brand-burgundy-deep: #1D0409;
+        --brand-cream: #F2EBE0;
+        --brand-gold: #E5C158;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background-color: var(--brand-burgundy-deep);
+        font-family: "Outfit", "Inter", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      #camera-stage {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        z-index: 1;
+      }
+      #a-roll {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+        transform-origin: 50% 42%;
+      }
+      #cinematic-vignette {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(29, 4, 9, 0.78) 0%,
+          rgba(110, 22, 41, 0.25) 22%,
+          rgba(0, 0, 0, 0) 44%,
+          rgba(0, 0, 0, 0.16) 70%,
+          rgba(29, 4, 9, 0.88) 92%,
+          rgba(29, 4, 9, 0.96) 100%
+        );
+        pointer-events: none;
+        z-index: 2;
+      }
+      #flash-transition {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 35%, #F2EBE0 0%, #6E1629 65%, transparent 100%);
+        opacity: 0;
+        mix-blend-mode: screen;
+        pointer-events: none;
+        z-index: 25;
+      }
+      .comp-layer {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="91.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Master Camera Track (Video + Mastered Audio) -->
+      <div id="camera-stage" data-layout-allow-overflow>
+        <video
+          id="a-roll"
+          class="clip"
+          src="assets/college_vs_market.mp4"
+          playsinline
+          data-has-audio="true"
+          data-start="0"
+          data-duration="91.5"
+          data-track-index="0"
+        ></video>
+      </div>
+
+      <!-- Cinematic Vignette & Color Grade Scrim -->
+      <div id="cinematic-vignette" data-layout-ignore></div>
+
+      <!-- Optical Flash & Whip Transition Overlay -->
+      <div id="flash-transition" data-layout-ignore></div>
+
+      <!-- Graphics & Motion Cards Sub-Composition (Track 1) -->
+      <div
+        id="graphics"
+        class="comp-layer"
+        data-composition-id="graphics"
+        data-composition-src="compositions/graphics.html"
+        data-track-kind="graphics"
+        data-start="0"
+        data-duration="91.5"
+        data-track-index="1"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 10"
+      ></div>
+
+      <!-- Interactive Word-by-Word Captions Sub-Composition (Track 2) -->
+      <div
+        id="captions"
+        class="comp-layer"
+        data-composition-id="captions"
+        data-composition-src="compositions/captions.html"
+        data-track-kind="captions"
+        data-start="0"
+        data-duration="91.5"
+        data-track-index="2"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 20"
+      ></div>
+
+      <!-- Studio Sound Effects Track (Track 4) -->
+      <audio id="sfx-impact-1" class="clip" src="assets/sfx/sub_impact.wav" data-start="0.05" data-duration="1.2" data-track-index="4" data-volume="0.42"></audio>
+      <audio id="sfx-whoosh-1" class="clip" src="assets/sfx/whoosh.wav" data-start="0.15" data-duration="0.6" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-pop-1" class="clip" src="assets/sfx/pop.wav" data-start="1.4" data-duration="0.4" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="sfx-whoosh-2" class="clip" src="assets/sfx/whoosh.wav" data-start="3.32" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-2" class="clip" src="assets/sfx/pop.wav" data-start="3.55" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-click-1" class="clip" src="assets/sfx/click.wav" data-start="7.1" data-duration="0.4" data-track-index="5" data-volume="0.34"></audio>
+      <audio id="sfx-ding-1" class="clip" src="assets/sfx/ding.wav" data-start="9.4" data-duration="0.8" data-track-index="4" data-volume="0.32"></audio>
+      <audio id="sfx-whoosh-3" class="clip" src="assets/sfx/whoosh.wav" data-start="10.5" data-duration="0.6" data-track-index="5" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-4" class="clip" src="assets/sfx/whoosh.wav" data-start="14.84" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-web" class="clip" src="assets/sfx/pop.wav" data-start="18.38" data-duration="0.4" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-mob" class="clip" src="assets/sfx/pop.wav" data-start="19.42" data-duration="0.4" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-click-2" class="clip" src="assets/sfx/click.wav" data-start="20.66" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-pop-alg" class="clip" src="assets/sfx/pop.wav" data-start="23.32" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-arch" class="clip" src="assets/sfx/pop.wav" data-start="23.9" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-os" class="clip" src="assets/sfx/pop.wav" data-start="24.8" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-net" class="clip" src="assets/sfx/pop.wav" data-start="25.9" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-ding-2" class="clip" src="assets/sfx/ding.wav" data-start="26.8" data-duration="0.8" data-track-index="4" data-volume="0.32"></audio>
+      <audio id="sfx-impact-2" class="clip" src="assets/sfx/sub_impact.wav" data-start="28.1" data-duration="1.2" data-track-index="4" data-volume="0.42"></audio>
+      <audio id="sfx-whoosh-5" class="clip" src="assets/sfx/whoosh.wav" data-start="28.2" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-whoosh-6" class="clip" src="assets/sfx/whoosh.wav" data-start="34.32" data-duration="0.6" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-git" class="clip" src="assets/sfx/pop.wav" data-start="35.08" data-duration="0.4" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="sfx-pop-cv" class="clip" src="assets/sfx/pop.wav" data-start="35.76" data-duration="0.4" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="sfx-pop-port" class="clip" src="assets/sfx/pop.wav" data-start="36.72" data-duration="0.4" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="sfx-ding-3" class="clip" src="assets/sfx/ding.wav" data-start="38.5" data-duration="0.8" data-track-index="4" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-7" class="clip" src="assets/sfx/whoosh.wav" data-start="40.86" data-duration="0.6" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-click-3" class="clip" src="assets/sfx/click.wav" data-start="42.6" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-pop-build" class="clip" src="assets/sfx/pop.wav" data-start="43.72" data-duration="0.4" data-track-index="5" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-8" class="clip" src="assets/sfx/whoosh.wav" data-start="48.7" data-duration="0.6" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-team" class="clip" src="assets/sfx/pop.wav" data-start="49.64" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-req" class="clip" src="assets/sfx/pop.wav" data-start="50.48" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-plan" class="clip" src="assets/sfx/pop.wav" data-start="51.52" data-duration="0.4" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-ding-4" class="clip" src="assets/sfx/ding.wav" data-start="53.08" data-duration="0.8" data-track-index="4" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-9" class="clip" src="assets/sfx/whoosh.wav" data-start="54.26" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-courses" class="clip" src="assets/sfx/pop.wav" data-start="57.1" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-impact-3" class="clip" src="assets/sfx/sub_impact.wav" data-start="61.92" data-duration="1.2" data-track-index="4" data-volume="0.42"></audio>
+      <audio id="sfx-whoosh-10" class="clip" src="assets/sfx/whoosh.wav" data-start="62.05" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-ding-5" class="clip" src="assets/sfx/ding.wav" data-start="66.2" data-duration="0.8" data-track-index="4" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-11" class="clip" src="assets/sfx/whoosh.wav" data-start="68.16" data-duration="0.6" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="sfx-pop-bal" class="clip" src="assets/sfx/pop.wav" data-start="70.4" data-duration="0.4" data-track-index="5" data-volume="0.34"></audio>
+      <audio id="sfx-whoosh-12" class="clip" src="assets/sfx/whoosh.wav" data-start="74.1" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-f1" class="clip" src="assets/sfx/pop.wav" data-start="76.4" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-pop-f2" class="clip" src="assets/sfx/pop.wav" data-start="77.2" data-duration="0.4" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-ding-6" class="clip" src="assets/sfx/ding.wav" data-start="79.9" data-duration="0.8" data-track-index="4" data-volume="0.38"></audio>
+      <audio id="sfx-impact-4" class="clip" src="assets/sfx/sub_impact.wav" data-start="83.04" data-duration="1.2" data-track-index="4" data-volume="0.4"></audio>
+      <audio id="sfx-whoosh-13" class="clip" src="assets/sfx/whoosh.wav" data-start="83.15" data-duration="0.6" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-pop-cta" class="clip" src="assets/sfx/pop.wav" data-start="85.1" data-duration="0.4" data-track-index="5" data-volume="0.38"></audio>
+      <audio id="sfx-ding-end" class="clip" src="assets/sfx/ding.wav" data-start="90.4" data-duration="0.9" data-track-index="4" data-volume="0.4"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Dynamic Multi-Shot Camera Zoom In / Zoom Out Choreography
+      const shots = [
+        { start: 0.0, end: 3.32, sZoom: 1.0, eZoom: 1.13, flash: true },
+        { start: 3.32, end: 7.10, sZoom: 1.19, eZoom: 1.15, flash: true },
+        { start: 7.10, end: 14.84, sZoom: 1.03, eZoom: 1.12, flash: false },
+        { start: 14.84, end: 20.66, sZoom: 1.18, eZoom: 1.23, flash: true },
+        { start: 20.66, end: 28.10, sZoom: 1.05, eZoom: 1.11, flash: true },
+        { start: 28.10, end: 34.32, sZoom: 1.16, eZoom: 1.24, flash: true },
+        { start: 34.32, end: 40.86, sZoom: 1.06, eZoom: 1.14, flash: true },
+        { start: 40.86, end: 43.72, sZoom: 1.22, eZoom: 1.18, flash: true },
+        { start: 43.72, end: 48.70, sZoom: 1.05, eZoom: 1.12, flash: false },
+        { start: 48.70, end: 54.26, sZoom: 1.16, eZoom: 1.21, flash: true },
+        { start: 54.26, end: 61.92, sZoom: 1.04, eZoom: 1.13, flash: true },
+        { start: 61.92, end: 68.16, sZoom: 1.18, eZoom: 1.24, flash: true },
+        { start: 68.16, end: 74.10, sZoom: 1.07, eZoom: 1.14, flash: true },
+        { start: 74.10, end: 83.04, sZoom: 1.15, eZoom: 1.05, flash: true },
+        { start: 83.04, end: 91.50, sZoom: 1.12, eZoom: 1.20, flash: true }
+      ];
+
+      shots.forEach((shot) => {
+        const dur = Math.max(0.1, shot.end - shot.start);
+        tl.fromTo(
+          "#camera-stage",
+          { scale: shot.sZoom },
+          { scale: shot.eZoom, duration: dur, ease: "power1.inOut" },
+          shot.start
+        );
+        if (shot.flash) {
+          tl.fromTo(
+            "#flash-transition",
+            { opacity: 0.42 },
+            { opacity: 0, duration: 0.32, ease: "power2.out" },
+            shot.start
+          );
+        }
+      });
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

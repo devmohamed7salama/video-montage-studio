@@ -1,0 +1,15 @@
+node_modules
+build
+build_v2
+build_vid*
+out
+outputs
+renders
+inputs
+public
+scratch
+.transcode-cache
+.waveform-cache
+.thumbnails
+.agents
+.hyperframes

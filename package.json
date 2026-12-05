@@ -1,0 +1,41 @@
+{
+  "name": "video-montage-studio",
+  "version": "1.0.0",
+  "description": "استوديو المونتاج والأنميشن البرمجي الاحترافي عبر Antigravity (Remotion + Shiki + Playwright + Whisper + FFmpeg)",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:voiceover:reels": "remotion render src/index.ts VoiceOverReels outputs/voiceover_reels_1080x1920_60fps.mp4 --codec=h264 --crf=17",
+    "render:voiceover:youtube": "remotion render src/index.ts VoiceOverYouTube outputs/voiceover_youtube_1920x1080_60fps.mp4 --codec=h264 --crf=17",
+    "render:talkinghead:reels": "remotion render src/index.ts TalkingHeadReels outputs/talkinghead_reels_1080x1920_60fps.mp4 --codec=h264 --crf=17",
+    "render:talkinghead:youtube": "remotion render src/index.ts TalkingHeadYouTube outputs/talkinghead_youtube_1920x1080_60fps.mp4 --codec=h264 --crf=17",
+    "code2img": "node scripts/code_to_image.mjs",
+    "sfx:generate": "python scripts/generate_sfx.py",
+    "audio:clean": "python scripts/clean_audio.py",
+    "captions:extract": "python scripts/transcribe_words.py",
+    "pipeline": "python scripts/master_pipeline.py"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/motion-blur": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "@remotion/shapes": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "gsap": "^3.12.5",
+    "lucide-react": "^0.460.0",
+    "mermaid": "^11.4.0",
+    "playwright": "^1.49.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "shiki": "^1.24.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}
+
